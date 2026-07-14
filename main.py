@@ -1,12 +1,13 @@
-# Printing a greeting message
-print("Hello, world!")
+#Print a Sentence 
+print("Welcome to the world of programming!")
 
-# Printing my name
-print("My name is Alex.")
+#Print a Number
+print(4)
 
-# Printing a fun fact about myself
-# print("I love playing soccer.")
-print("I love playing soccer.")
+#Next Line after print
+print("Hello Python \n")
 
-# Performing and printing a simple calculation
-print("The result of 3 + 5 is:", 3 + 5)
+#Print all the keywords present in Python
+print("Keywords in Python are....")
+import keyword
+print(keyword.kwlist)
